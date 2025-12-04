@@ -1,0 +1,2 @@
+# NextGenEdu-
+AI education assistant 
